@@ -13,3 +13,7 @@ It fetches data from yfinance and places trades on TradingView Paper Trading via
 It fetches data from yfinance (currently data from ICICIDirect is not working), and places trades live on ICICIDirect through the Breeze API.
 
 ICICI doesn't send notifications about whether trades have been filled. So `checkStatus.py` is used check whether the status of the order is filled yet. This is a subprocess for the main program.
+
+### trader.py
+
+This is a class to combine all the vendors to make coding them easier. It is still not in use right now except for `checkStatus.py`.
