@@ -1,4 +1,4 @@
-# Welcome to the Money Maker Wiki!
+Welcome to the Money Maker Wiki!
 
 This wiki provides documentation and additional information about Money Maker.
 
